@@ -4,6 +4,7 @@
 
 Head of the **Geospatial Technologies Development Division** at the National Statistics Committee of Uzbekistan. I lead a team of GIS specialists and coordinate the geospatial side of the national Population, Agricultural and Business Censuses: address registers, building detection, land-cover maps, crop classification and GeoAI.
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--4972--8025-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-4972-8025)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ogabek--otokhonov-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ogabek-otokhonov)
 [![Telegram](https://img.shields.io/badge/Telegram-@Otoxonov__Ogabek-26A5E4?logo=telegram&logoColor=white)](https://t.me/Otoxonov_Ogabek)
 [![GIS Channel](https://img.shields.io/badge/GIS%20Channel-Bek__GIS-26A5E4?logo=telegram&logoColor=white)](https://t.me/Bek_GIS)
@@ -46,6 +47,8 @@ Head of the **Geospatial Technologies Development Division** at the National Sta
 - **BSc, Geodesy, Cartography and Cadastre.** Urgench State University (2020–2024), **GPA 5.0 / 5.0**.
 
 ### 📄 Publications
+Full list on [ORCID](https://orcid.org/0009-0000-4972-8025).
+
 - **2026.** Ahn, Kim, Juraev, Koriyev & **Otokhonov**. *Planning reform and heritage governance in Uzbekistan: a spatial analysis of urban expansion (2005–2025).* Planning Practice & Research. [doi](https://doi.org/10.1080/02697459.2026.2686994) · **Scopus Q2**
 - **2026.** **Otokhonov**, Ashirov & Nurullayev. *Remote sensing and machine learning for mapping irrigated agricultural lands (Urgench district).* Ekonomika i Sotsium.
 - **2025.** **Otokhonov** & Ashirov. *Short-term vegetation cover change analysis (2020–2025) in the Lower Amu Darya State Biosphere Reserve using Sentinel-2.* Ekonomika i Sotsium.
